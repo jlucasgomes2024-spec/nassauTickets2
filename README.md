@@ -125,7 +125,7 @@ git push -u origin dev
 
 ## Membros
 
-João Lucas de Souza Gomes/ 01920838
+João Lucas de Souza Gomes q/ 01920838
 
 ## Licença
 
